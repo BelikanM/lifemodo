@@ -1,0 +1,145 @@
+Tomographie de la r´esistivit´e ´electrique (ERT)
+1
+Principe de la mesure
+Le sondage ´electrique est une m´ethode d’exploration du sous-sol qui repose sur la mesure de la
+r´esistivit´e ´electrique ρ (en Ω.m). Celle-ci caract´erise la capacit´e du courant ´electrique `a circuler dans
+le milieu naturel : sa connaissance permet d’appr´ehender la structure et la lithologie du sous-sol.
+L’injection d’un courant d’intensit´e connue et la mesure de la distribution du potentiel ´electrique,
+nous donnent une estimation de la r´esistivit´e apparente (ρa) du sous-sol.
+2
+Proc´edure
+2.1
+Instruments de mesure
+– Un syst`eme d’acquisition : l’ABEM qui contient les protocoles de mesure,
+– Un r´esistivim`etre ABEM qui mesure la r´esistivit´e apparente du milieu,
+– Une batterie de 12V (charg´ee !),
+– 64 ´electrodes en acier inoxydable,
+– 4 cˆables (jaunes) pour relier les ´electrodes au syst`eme d’acquisition, avec leurs bobines (faire
+attention `a bien ranger les cˆables pour qu’ils se d´eroulent facilement sur le terrain et prendre
+garde `a ne pas laisser traˆıner les emboˆuts),
+– Deux connecteurs de cˆables,
+– Un cˆable noir pour relier le r´esistivim`etre `a la centrale d’acquisition.
+Les tensions utilis´ees peuvent atteindre plusieurs centaines de volts et l’intensit´e du courant
+peut atteindre 500mA, il faut donc faire attention aux risques d’´electrocution mortelle.
+Fig. 1 – Un cˆable noir qui relie une ´electrode `a une prise
+1
+Fig. 2 – Le r´esistivim`etre ABEM, la centrale d’acquisiton et la batterie.
+2.2
+Protocole de mesure
+L’installation des cˆables et des ´electrodes (voir ﬁgure 1), le long d’un proﬁl, se fait apr`es l’ob-
+servation du terrain et un temps de r´eﬂexion pour essayer de recouper au mieux les accidents
+g´eologiques. Il faut ensuite connecter tous les cˆables `a l’entr´ee du r´esistivim`etre ABEM, lui mˆeme
+reli´e `a la centrale d’acquisition qui enregistre les r´esistivit´es apparentes mesur´ees(voir ﬁgure 2).
+Cet appareil, grˆace `a une batterie de 12V injecte le courant ´electrique entre les ´electrodes A et B et
+mesure le potentiel ´electrique entre les ´electrodes M et N. La centrale d’acquisition nous permet de
+choisir un des dispositifs (Schlumberger, Wenner, Dipˆole-diˆole...). Cet appareil contrˆole la matrice
+de relais sur laquelle les cˆables sont connect´es et toutes les ´electrodes peuvent jouer, tour `a tour,
+le rˆole A, B, M ou N.
+3
+Les diﬀ´erentes conﬁgurations
+Le courant est inject´e via deux ´electrodes d’injection – les ´electrodes A (pˆole +) et B (pˆole
+-) – et on mesure la diﬀ´erence de potentiel entre deux ´electrodes de mesure – les ´electrodes M et
+N. Les ´electrodes sont s´epar´ees toujours par la mˆeme distance, choisie judicieusement pour avoir
+un minimum de profondeur d’investigation et une r´esolution ad´equate `a l’´etude du milieu. Suivant
+le type de conﬁguration, le volume de la zone sond´ee varie, mais la profondeur de p´en´etration
+interpr´etable vaut toujours `a peu pr`es L
+8 pour un proﬁl de longueur L (voir ﬁgure 3).
+Fig. 3 – Sch´ema de la profondeur d’investigation par sondage electrique en fonction de
+la geometrie du dispositif
+2
+3.1
+La conﬁguration Schlumberger
+L = AB
+2 et l = MN
+2 . La g´eom´etrie du dispositif est illustr´ee sur la ﬁgure 4.
+ρa = πL2 −l2
+2l
+V
+I
+(1)
+Fig. 4 – Conﬁguration Schlumberger.
+3.2
+La conﬁguration Wenner
+a = AM = MN = NB. La g´eom´etrie du dispositif est illustr´ee sur la ﬁgure 5.
+ρa = 2πaV
+I
+(2)
+Fig. 5 – Conﬁguration Wenner.
+3.3
+La conﬁguration Dipˆole-dipˆole
+a = AB = MN et AB = a
+2. La g´eom´etrie du dispositif est illustr´ee sur la ﬁgure 6.
+ρa = πan(n + 1)(n + 2)V
+I
+(3)
+3
+Fig. 6 – Conﬁguration Dipˆole-dipˆole.
+4
+Interpr´etation des pseudo-sections et mod`eles de r´esistivit´e
+4.1
+D´eﬁnition d’une pseudo-section
+La premi`ere ´etape dans l’interpr´etation des donn´ees en tomographie ´electrique consite `a construire
+une pseudo-section. Une pseudo-section est une carte de r´esultat qui pr´esente les valeurs des
+r´esistivit´es apparentes calcul´ees `a partir de la diﬀ´erence de potentiel mesur´ee aux bornes de deux
+´electrodes de mesure ainsi que de la valeur du courant inject´e entre les deux ´electrodes d’injection.
+La couleur d’un point sur la pseudo-section repr´esente donc la valeur de la r´esistivit´e apparente en
+ce point.
+Fig. 7 – carte de pseudo-section
+Pour comprendre ce que ces points repr´esentent, prenons l’exemple de mesures r´ealis´ees dans
+la conﬁguration Wenner et int´eressons nous au quadrupˆole (1,2,3,4) de la ﬁgure 8. Le courant est
+inject´e entre les deux ´electrodes d’injection (1 et 4), puis la diﬀ´erence de potentiel est mesur´ee entre
+les deux ´electrodes de mesure (2 et 3), le calcul de la r´esistivit´e apparente se fait automatiquement
+dans la boˆıte d’acquisition (voir ´equation 2 pour la conﬁguration Wenner).
+La r´esistivit´e apparente du quadrupˆole (1,2,3,4) sera positionn´ee `a l’intersection de la droite
+passant par l’´electrode 2 et de celle passant par l’´electrode 3 et faisant un angle de - et +
+π
+4,
+respectivement, avec l’horizontale. De mˆeme pour le quadrupˆole (1,3,5,7), on positionne la r´esistivit´e
+apparente `a l’intersection des droites passant par les ´electrodes de mesure (3,5) et faisant un angle
+de - et + π
+4 avec l’horizontale. On repr´esente ainsi l’ensemble des valeurs mesur´ees aux bornes de
+chaque quadrupˆole par des points. La profondeur de ces points augmente avec l’´ecartement entre
+les ´electrodes de mesure et leur position indique le quadrupˆole de mesure le long du proﬁl. Pour 16
+´electrodes, il existe 35 combinaisons possibles de quadrupˆoles.
+4
+Fig. 8 – Principe de construction d’une pseudo-section pour la conﬁguration Wenner
+4.2
+Le mod`ele d’inversion
+Toutes les m´ethodes d’inversion tentent essentiellement de d´eterminer un mod`ele de subsurface
+qui se rapproche au mieux des mesures. Un mod`ele est une repr´esentation math´ematique id´ealis´ee
+d’une portion de la Terre. Il existe une application math´ematique : la m´ethode des ´el´ements
+ﬁnis ou des diﬀ´erences ﬁnies qui permet de passer de l’espace des mesures : la r´esistivit´e apparente
+`a l’espace des param`etres physiques du mod`ele `a estimer : la valeur de la r´esistivit´e en chaque
+point de la section.
+Nous avons utilis´e le logiciel res2dinv pour obtenir des mod`eles `a partir de nos donn´ees (la pseudo-
+section). Le programme d’inversion peut ˆetre utilis´e pour diﬀ´erentes conﬁgurations d’´electrodes
+notamment celles d´ecrites dans le paragraphe 3 (Wenner, Schlumberger, Dipˆole-Dipˆole). Chaque
+type de conﬁguration a ses avantages et inconv´enients. Il faudra donc choisir, `a l’aide du logiciel
+d’inversion, la meilleure conﬁguration en fonction des structures g´eologiques que l’on cherche `a
+mettre en ´evidence.
+Fig. 9 – Mod`ele d’inversion
+Plusieurs m´ethodes d’inversion (robuste, moindres carr´ees, simple ...) sont fournies avec le logi-
+ciel et il est conseill´e d’en tester plusieurs aﬁn de choisir celle qui correspondra le mieux au terrain.
+Le logiciel permet de supprimer les ”mauvaises” mesures aﬁn qu’elles ne soient pas inclues dans le
+calcul du mod`ele. Il existe deux types d’erreurs : syst´ematiques et al´eatoires. Les erreurs syst´ematiques
+se produisent lorsqu’un probl`eme surgit au cours de l’acquisition des donn´ees (probl`emes de cˆables,
+mauvais contact entre le sol et les ´electrodes). Les erreurs al´eatoires concernent les param`etres que
+l’on ne peut pas contrˆoler (variation diurne, tempˆete magn´etique) et qui sont plus diﬃciles `a mettre
+en ´evidence.
+5
+4.3
+Pseudo-section calcul´ee
+Cette image (ﬁgure 10), utilise la distribution des r´esistivit´es calcul´ees `a partir du mod`ele. Il
+donne la r´esistivit´e apparente que l’on aurait mesur´ee si l’on avait une distribution de r´esistivit´es
+du sous-sol identique au mod`ele calcul´e. On l’appelle la pseudo-section calcul´ee.
+Fig. 10 – carte de pseudo-section calcul´ee
+Simplement : on fait des mesures de r´esistivit´es apparentes, l’inversion des donn´ees nous donne
+une carte de r´esistivit´e (le mod`ele) et si on calcule `a partir de ce mod`ele les r´esistivit´es apparentes,
+on obtient une pseudo-section calcul´ee.
+Le logiciel compare ensuite la pseudo-section mesur´ee et mod´elis´ee et fournit un pourcentage
+d’erreur entre les deux. Il faut choisir le mod`ele de r´esistivit´e de fa¸con `a minimiser l’´ecart entre la
+pseudo-section mesur´ee et calcul´ee.
+Le probl`eme des m´ethodes d’inversion dans le domaine de la g´eophysique concerne la non unicit´e
+des solutions : pour une mesure i.e une pseudo-section (ﬁgure 7), on peut g´en´erer de nombreux
+mod`eles d’inversion (ﬁgure 9) qui s’approchent de la valeur de r´esistivit´e apparente mesur´ee.
+6
