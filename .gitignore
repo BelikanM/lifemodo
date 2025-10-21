@@ -1,36 +1,22 @@
-# Environnements Python
+# Virtual environments
 kibali_env/
 pytorch_env/
+
+# Large models / binaries
+*.pt
+*.onnx
+*.data
+*.npy
+
+# Caches / system files
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.sqlite3
-
-# Fichiers sensibles
-.env
-.env.docx
-*.key
-*.pem
-*.json    # si tu veux ignorer certains fichiers JSON sensibles, comme metadata.json ou trajectories.json
-# tu peux aussi faire :
-metadata.json
-trajectories.json
-
-# Fichiers générés ou volumineux
-generated/
-generated_content/
-cptu_data/
-graphs/
-maps/
-pdfs/
-uploads/
-videos/
-vectordb/
-
-# OS spécifiques
-.DS_Store
-Thumbs.db
-
-# Logs
 *.log
+*.tmp
+.vscode/
+.streamlit/
+.bash_history
+.bashrc
+.profile
+.cache/
+.config/
